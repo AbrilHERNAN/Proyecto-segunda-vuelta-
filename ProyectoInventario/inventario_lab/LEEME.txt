@@ -1,0 +1,4 @@
+1. Copiar la carpeta inventario_lab en C:\xampp\htdocs\
+2. Encender Apache y MySQL en XAMPP.
+3. Entrar a http://localhost/phpmyadmin, pestaña Importar, elegir base_datos.sql e importar.
+4. Abrir http://localhost/inventario_lab/
